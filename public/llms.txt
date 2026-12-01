@@ -1,0 +1,41 @@
+# OdontoShield
+
+> Plataforma brasileira de Compliance Sanitário e Biossegurança Odontológica (modelo OaaS — Operação Assistida + Software) focada na adequação completa de consultórios, clínicas e redes odontológicas à Anvisa RDC 1002/2025 e RDC 15/2012.
+
+## Sobre o Produto
+O OdontoShield resolve a regularização sanitária, abertura/renovação de Alvará Sanitário e rotina contínua de CME (Central de Material e Esterilização) para dentistas e clínicas odontológicas no Brasil. Diferente de ERPs tradicionais (que cuidam apenas de agenda e financeiro) ou consultorias manuais caras, o OdontoShield estrutura os 8 POPs obrigatórios, o Livro Digital de Autoclave, a rastreabilidade de instrumentais e o Dossiê VISA em até 48 horas, mantendo a rotina monitorada com alertas proativos no WhatsApp.
+
+## Principais Funcionalidades e Entregáveis
+- **Dossiê Sanitário VISA em 1 Clique:** Relatório consolidado em PDF com dados da clínica e Responsável Técnico (RT), índice de prontidão RDC 1002/2025, histórico de ciclos de autoclave, laudos de equipamentos e os 8 POPs homologados.
+- **8 POPs Obrigatórios Personalizados (RDC 1002/2025 Art. 16 e 21):** Procedimentos Operacionais Padrão preenchidos com CNPJ, CRO-PJ e RT, com coleta de assinatura digital da equipe (ASB/TSB) no celular e hash criptográfico SHA-256.
+- **Livro Digital de Autoclave e CME (Guarda de 5 Anos):** Registro rápido (30 segundos) com prova fotográfica da fita integradora Classe 5 e do teste biológico semanal (Geobacillus stearothermophilus) armazenados em nuvem pelo prazo mínimo legal de 5 anos.
+- **Rastreabilidade de Kits Estéreis sem Impressora Térmica:** Sistema de Código Curto inteligente (ex.: `#2610-P01`) para anotar direto no papel grau cirúrgico, além de geração de etiquetas com QR Code em folhas Pimaco A4 ou impressoras térmicas e vínculo ao paciente em 2 segundos.
+- **Gestão de Equipamentos e Laudos Obrigatórios:** Controle de vencimentos e alertas via WhatsApp (30 dias antes) para Levantamento Radiométrico e teste de fuga do Raio-X (RDC 611), Teste Hidrostático de compressor (NR-13), qualificação térmica da autoclave e manutenção preventiva.
+- **Diagnóstico de Prontidão VISA Gratuito:** Ferramenta interativa online para avaliar o risco sanitário do consultório frente à RDC 1002/2025.
+
+## Planos e Investimento (Brasil - BRL)
+### Implantação / Adequação Expressa (pagamento único)
+- **Adequação Expressa Solo (1 Cadeira):** R$ 1.490 (ou 3x de R$ 496 sem juros) — 8 POPs personalizados, cadastro completo, assinaturas digitais, treinamento em vídeo e Dossiê Sanitário inicial em até 48h.
+- **Adequação Expressa Clínica Plena (2 a 4 Cadeiras):** R$ 2.490 (ou 3x de R$ 830 sem juros) — tudo da Solo + múltiplas salas/autoclaves, auditoria de laudos (Raio-X, NR-13, validação térmica), rastreabilidade e pré-auditoria simulada.
+
+### Gestão Contínua (recorrência com plataforma inclusa)
+- **Gestão Contínua Solo (1 Cadeira):** R$ 247/mês no plano anual (ou R$ 297/mês no mensal).
+- **Gestão Contínua Clínica Pro (2 a 4 Cadeiras):** R$ 417/mês no plano anual (ou R$ 497/mês no mensal).
+- **Redes & Franquias (5+ Cadeiras / Multi-unidades):** a partir de R$ 597/mês por unidade.
+
+## Perguntas Frequentes (FAQ)
+- **Qual a diferença entre o OdontoShield e Simples Dental, Clinicorp ou Dental Office?** Os ERPs odontológicos cuidam da recepção (agenda, financeiro e prontuário). O OdontoShield é complementar e atua na sala de esterilização (CME), POPs, guarda de prova fotográfica por 5 anos, laudos técnicos (Raio-X e NR-13) e Dossiê para fiscalização da Vigilância Sanitária.
+- **O fiscal da Vigilância Sanitária aceita o livro de autoclave e o dossiê digitais?** Sim. A RDC 1002/2025 e a RDC 15/2012 autorizam registros informatizados desde que garantam rastreabilidade, integridade e guarda pelo prazo mínimo legal de 5 anos.
+- **Precisa comprar impressora térmica para rastrear pacotes estéreis?** Não. O sistema oferece Código Curto para anotar no papel grau cirúrgico e também gera etiquetas QR Code para folhas Pimaco A4 ou impressoras térmicas.
+
+## Links Oficiais
+- [Página Principal e Diagnóstico Gratuito VISA](https://odontoshield.com.br/lp): Apresentação completa do OdontoShield, diagnóstico interativo RDC 1002/2025, planos e FAQ.
+- [Área do Cliente / Plataforma](https://odontoshield.com.br): Acesso ao painel de gestão de CME, POPs, equipamentos e Dossiê VISA.
+- [Verificação Pública de Rastreabilidade](https://odontoshield.com.br/rastrear): Consulta pública de rastreabilidade de lotes e kits estéreis por QR Code.
+
+## Contato e Redes Sociais
+- **Site:** https://odontoshield.com.br
+- **E-mail:** contato@odontoshield.com.br
+- **Instagram:** https://www.instagram.com/odonto_shield
+- **TikTok:** https://www.tiktok.com/@odontoshield
+- **País / Idioma:** Brasil (Português - pt-BR)
